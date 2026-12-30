@@ -1,0 +1,143 @@
+{
+  "opus": {
+    "name": "opus"
+  },
+  "haiku": {
+    "name": "haiku"
+  },
+  "sonnet": {
+    "name": "sonnet"
+  },
+  "chat-model": {
+    "name": "chat-model"
+  },
+  "text-embedding": {
+    "name": "text-embedding"
+  },
+  "agent-resco-large": {
+    "name": "agent-resco-large"
+  },
+  "agent-resco-small": {
+    "name": "agent-resco-small"
+  },
+  "agent-resco-medium": {
+    "name": "agent-resco-medium"
+  },
+  "gemini-3-flash-preview": {
+    "name": "gemini-3-flash-preview"
+  },
+  "claude-opus-4-5": {
+    "name": "claude-opus-4-5"
+  },
+  "gpt-realtime": {
+    "name": "gpt-realtime"
+  },
+  "gpt-5-nano": {
+    "name": "gpt-5-nano"
+  },
+  "gpt-5-mini": {
+    "name": "gpt-5-mini"
+  },
+  "gpt-5.1": {
+    "name": "gpt-5.1"
+  },
+  "gpt-5.1-codex-max": {
+    "name": "gpt-5.1-codex-max"
+  },
+  "gpt-5.2-chat": {
+    "name": "gpt-5.2-chat"
+  },
+  "chat-gpt": {
+    "name": "chat-gpt"
+  },
+  "gpt-5.1-codex": {
+    "name": "gpt-5.1-codex"
+  },
+  "claude-sonnet-4-5": {
+    "name": "claude-sonnet-4-5"
+  },
+  "claude-opus-4-6": {
+    "name": "claude-opus-4-6"
+  },
+  "gemini-3.1-pro-preview": {
+    "name": "gemini-3.1-pro-preview"
+  },
+  "claude-sonnet-4-6": {
+    "name": "claude-sonnet-4-6"
+  },
+  "claude-haiku-4-5": {
+    "name": "claude-haiku-4-5"
+  },
+  "gpt-5.4": {
+    "name": "gpt-5.4"
+  },
+  "claude-opus-4-7": {
+    "name": "claude-opus-4-7"
+  },
+  "claude-haiku-4-5-aws": {
+    "name": "claude-haiku-4-5-aws"
+  },
+  "nova-pro-v1": {
+    "name": "nova-pro-v1"
+  },
+  "qwen.qwen3-coder-480b-a35b-v1:0": {
+    "name": "qwen.qwen3-coder-480b-a35b-v1:0"
+  },
+  "kimi-k2.5-aws": {
+    "name": "kimi-k2.5-aws"
+  },
+  "qwen3-aws": {
+    "name": "qwen3-aws"
+  },
+  "nemotron-super-3-aws": {
+    "name": "nemotron-super-3-aws"
+  },
+  "gemini-robotics-er-1.6-preview": {
+    "name": "gemini-robotics-er-1.6-preview"
+  },
+  "gemini-3.5-flash": {
+    "name": "gemini-3.5-flash"
+  },
+  "gemini-3.1-flash-lite": {
+    "name": "gemini-3.1-flash-lite"
+  },
+  "claude-opus-4-7-aws": {
+    "name": "claude-opus-4-7-aws"
+  },
+  "claude-opus-4-8-aws": {
+    "name": "claude-opus-4-8-aws"
+  },
+  "kimi-k2.6": {
+    "name": "kimi-k2.6"
+  },
+  "deepseek-v4-pro": {
+    "name": "deepseek-v4-pro"
+  },
+  "gpt-realtime-mini": {
+    "name": "gpt-realtime-mini"
+  },
+  "text-embedding-ada-002": {
+    "name": "text-embedding-ada-002"
+  },
+  "phi-4-reasoning": {
+    "name": "phi-4-reasoning"
+  },
+  "claude-fable-5": {
+    "name": "claude-fable-5"
+  },
+  "gpt-5.3-codex": {
+    "name": "gpt-5.3-codex"
+  },
+  "gpt-5.6-luna": {
+    "name": "gpt-5.6-luna"
+  },
+  "gpt-5.6-terra": {
+    "name": "gpt-5.6-terra"
+  },
+  "gpt-5.6-sol": {
+    "name": "gpt-5.6-sol"
+  },
+  "claude-sonnet-4-6-aws": {
+    "name": "claude-sonnet-4-6-aws"
+  }
+}

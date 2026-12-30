@@ -1,0 +1,24 @@
+# Ignore everything
+/*
+!/.gitignore
+!/fish
+!/fish/**
+fish/conf.d/anthropic.fish
+fish/fish_variables
+!/opencode
+!/opencode/skills
+!/opencode/skills/**
+opencode/opencode.jsonc
+opencode/service.json
+!/nvim
+!/nvim/**
+!/ghostty
+!/ghostty/**
+!/.editorconfig
+!/starship.toml
+!/starship.light.toml
+!README.md
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+opencode/litellm.key

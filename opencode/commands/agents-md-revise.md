@@ -1,0 +1,1 @@
+/Users/michalurban/code/opencode-power-pack/commands/agents-md-revise.md

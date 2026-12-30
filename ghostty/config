@@ -1,0 +1,45 @@
+# Theme - auto switch between dark/light based on system appearance
+theme = light:catppuccin-latte,dark:catppuccin-macchiato
+
+# Font
+font-size = 14
+font-thicken = true
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = false
+mouse-hide-while-typing = true
+
+# Window
+window-padding-x = 4
+window-padding-y = 4
+window-padding-balance = true
+background-opacity = 0.95
+background-blur = true
+unfocused-split-opacity = 0.9
+confirm-close-surface = false
+macos-titlebar-style = tabs
+
+# Shell integration
+shell-integration = detect
+shell-integration-features = cursor,sudo,title
+
+# Clipboard
+clipboard-read = allow
+clipboard-write = allow
+copy-on-select = clipboard
+
+# Scrollback - 10GB, effectively unlimited (Ghostty does not yet support true unlimited)
+scrollback-limit = 10000000000
+
+# macOS - option key as alt so shells get meta bindings
+macos-option-as-alt = true
+
+# Restore window/tab/split layout across launches
+window-save-state = always
+
+# Selection
+selection-clear-on-typing = true
+
+# Misc
+mouse-scroll-multiplier = 1

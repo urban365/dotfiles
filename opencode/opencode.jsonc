@@ -1,0 +1,98 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "@tarquinen/opencode-dcp",
+  ],
+  "providers": {
+    "anthropic": {
+      "settings": {
+        "baseURL": "https://llm-proxy.dev.resco.net/v1",
+        "apiKey": "{file:~/.config/opencode/litellm.key}"
+      },
+      // Gateway only serves the -aws names; map catalog IDs onto them
+      "models": {
+        "claude-opus-5-5": { "modelID": "claude-opus-5-5-aws" },
+        "claude-sonnet-5-5": { "modelID": "claude-sonnet-5-5-aws" },
+        "claude-haiku-5-5": { "modelID": "claude-haiku-5-5-aws" },
+        "claude-fable-5-2": { "modelID": "claude-fable-5-2-aws" },
+        "claude-fable-5-1": { "modelID": "claude-fable-5-1-aws" },
+        "claude-opus-5": { "modelID": "claude-opus-5-aws" },
+        "claude-sonnet-5": { "modelID": "claude-sonnet-5-aws" }
+      }
+    },
+    "openai": {
+      "settings": {
+        "baseURL": "https://llm-proxy.dev.resco.net/v1",
+        "apiKey": "{file:~/.config/opencode/litellm.key}"
+      }
+    },
+    "litellm": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "name": "Resco LiteLLM",
+      "settings": {
+        "baseURL": "https://llm-proxy.dev.resco.net/v1",
+        "apiKey": "{file:~/.config/opencode/litellm.key}"
+      },
+      "models": {
+        "opus": { "name": "opus" },
+        "sonnet": { "name": "sonnet" },
+        "gpt-sol": { "name": "gpt-sol" },
+        "gpt-luna": { "name": "gpt-luna" },
+        "gpt-large": { "name": "gpt-large" },
+        "gpt-small": { "name": "gpt-small" },
+        "gpt-terra": { "name": "gpt-terra" },
+        "chat-model": { "name": "chat-model" },
+        "gpt-medium": { "name": "gpt-medium" },
+        "claude-opus": { "name": "claude-opus" },
+        "claude-haiku": { "name": "claude-haiku" },
+        "claude-large": { "name": "claude-large" },
+        "claude-small": { "name": "claude-small" },
+        "claude-medium": { "name": "claude-medium" },
+        "claude-sonnet": { "name": "claude-sonnet" },
+        "claude-xlarge": { "name": "claude-xlarge" },
+        "agent-resco-large": { "name": "agent-resco-large" },
+        "agent-resco-small": { "name": "agent-resco-small" },
+        "agent-resco-medium": { "name": "agent-resco-medium" },
+        "gpt-5-mini": { "name": "gpt-5-mini" },
+        "gpt-5.2-chat": { "name": "gpt-5.2-chat" },
+        "gemini-3.1-pro-preview": { "name": "gemini-3.1-pro-preview" },
+        "gpt-5.4": { "name": "gpt-5.4" },
+        "nova-pro-v1": { "name": "nova-pro-v1" },
+        "qwen.qwen3-coder-480b-a35b-v1:0": { "name": "qwen.qwen3-coder-480b-a35b-v1:0" },
+        "qwen3-aws": { "name": "qwen3-aws" },
+        "nemotron-super-3-aws": { "name": "nemotron-super-3-aws" },
+        "gemini-3.5-flash": { "name": "gemini-3.5-flash" },
+        "kimi-k2.6": { "name": "kimi-k2.6" },
+        "deepseek-v4-pro": { "name": "deepseek-v4-pro" },
+        "gemini-3.8-flash": { "name": "gemini-3.8-flash" },
+        "gpt-5.3-codex": { "name": "gpt-5.3-codex" },
+        "gpt-5.6-terra": { "name": "gpt-5.6-terra" },
+        "gpt-6-luna": { "name": "gpt-6-luna" },
+        "claude-opus-5-aws": { "name": "claude-opus-5-aws" },
+        "claude-fable-5-1-aws": { "name": "claude-fable-5-1-aws" },
+        "claude-opus-5-5-aws": { "name": "claude-opus-5-5-aws" },
+        "claude-fable-5-2-aws": { "name": "claude-fable-5-2-aws" },
+        "claude-sonnet-5-aws": { "name": "claude-sonnet-5-aws" },
+        "gpt-6-sol": { "name": "gpt-6-sol" },
+        "claude-sonnet-5-5-aws": { "name": "claude-sonnet-5-5-aws" },
+        "gpt-6.1-sol": { "name": "gpt-6.1-sol" },
+        "claude-haiku-5-5-aws": { "name": "claude-haiku-5-5-aws" },
+        "gpt-6.1-terra": { "name": "gpt-6.1-terra" },
+        "gemini-4-argon": { "name": "gemini-4-argon" },
+        "gemini-4-hydrogen": { "name": "gemini-4-hydrogen" },
+        "gemini-4-neon": { "name": "gemini-4-neon" },
+        "mistral-large-4-latest": { "name": "mistral-large-4-latest" },
+        "gpt-6.2-sol": { "name": "gpt-6.2-sol" },
+        "ergo-1.0": { "name": "ergo-1.0" }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "atlassian": {
+        "type": "remote",
+        "url": "https://mcp.atlassian.com/v2/mcp"
+      }
+    }
+  }
+}
